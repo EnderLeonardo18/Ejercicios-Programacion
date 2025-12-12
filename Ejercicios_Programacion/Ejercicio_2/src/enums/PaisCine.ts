@@ -1,4 +1,4 @@
-// 🎦 Países donde se produce cine y anime notable
+// 🎦 Países
 export enum PaisCine {
   EstadosUnidos = "Estados Unidos",
   ReinoUnido = "Reino Unido",

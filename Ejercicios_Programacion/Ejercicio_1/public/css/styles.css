@@ -16,7 +16,7 @@ h1 {
     color: #1c1e21;
 }
 
-/* Caja estilo formulario Facebook */
+/* Caja formulario */
 form, .result-box {
     background: #fff;
     width: 320px;
@@ -34,7 +34,7 @@ label {
     color: #606770;
 }
 
-/* Campos de texto estilo Instagram */
+/* Campos de texto */
 input[type="text"] {
     width: 100%;
     padding: 12px;
@@ -51,7 +51,7 @@ input[type="text"]:focus {
     box-shadow: 0 0 0 2px rgba(24, 119, 242, 0.2);
 }
 
-/* Botón estilo Facebook */
+/* Botón */
 button {
     width: 100%;
     padding: 12px;
