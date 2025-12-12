@@ -1,0 +1,55 @@
+# -----------------------------------
+# Configuración específica del proyecto
+# -----------------------------------
+
+# La ruta exacta para ignorar la carpeta de compilación 'dist'
+# que se encuentra dentro de Ejercicios_Programacion/Ejercicio_2/
+/Ejercicios_Programacion/Ejercicio_2/dist/
+
+# -----------------------------------
+# Ignorar dependencias y logs de Node.js
+# -----------------------------------
+
+# Carpetas de dependencias
+node_modules/
+
+# Archivos de log y debug
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Archivos de lock
+# Se recomienda NO ignorar package-lock.json si trabajas en equipo.
+# Si lo quieres ignorar, descomenta la siguiente línea:
+# package-lock.json
+
+# Cachés generadas
+.npm
+.eslintcache
+.cache
+*.tsbuildinfo
+
+# -----------------------------------
+# Ignorar salidas de compilación de TypeScript
+# -----------------------------------
+
+# Archivos compilados .js y .map generados (si no usas carpeta 'dist')
+# Si usas 'dist', esta regla es opcional pero segura:
+*.js.map
+
+# -----------------------------------
+# Archivos de Sistemas Operativos e IDEs
+# -----------------------------------
+
+# macOS
+.DS_Store
+.AppleDouble
+Icon
+
+# Windows
+Thumbs.db
+[Dd]esktop.ini
+
+# IDEs como VS Code
+.vscode/

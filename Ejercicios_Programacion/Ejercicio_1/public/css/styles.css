@@ -1,0 +1,121 @@
+/* Fuente moderna */
+body {
+    margin: 0;
+    padding: 0;
+    background: #f0f2f5;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Contenedor centrado */
+body, html {
+    height: 100%;
+}
+
+h1 {
+    text-align: center;
+    color: #1c1e21;
+}
+
+/* Caja estilo formulario Facebook */
+form, .result-box {
+    background: #fff;
+    width: 320px;
+    padding: 25px 30px;
+    margin: 30px auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Etiquetas */
+label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #606770;
+}
+
+/* Campos de texto estilo Instagram */
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    border: 1px solid #ccd0d5;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    outline: none;
+    transition: 0.2s;
+}
+
+input[type="text"]:focus {
+    border-color: #1877f2;
+    box-shadow: 0 0 0 2px rgba(24, 119, 242, 0.2);
+}
+
+/* Botón estilo Facebook */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #1877f2;
+    color: #fff;
+    border: none;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #166fe5;
+}
+
+/* Link volver */
+a {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #1877f2;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+/* --- Estilo elegante para la página de resultado --- */
+
+.result-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 120px;
+}
+
+.result-title {
+    font-size: 28px;
+    font-weight: 600;
+    color: #1c1e21;
+    margin-bottom: 20px;
+}
+
+.result-animal {
+    font-size: 42px;
+    font-weight: 700;
+    color: #1877f2;
+    margin-bottom: 40px;
+}
+
+/* Botón/enlace moderno */
+.back-link {
+    font-size: 16px;
+    text-decoration: none;
+    color: #1877f2;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: 0.2s ease-in-out;
+}
+
+.back-link:hover {
+    background: rgba(24, 119, 242, 0.1);
+}
+

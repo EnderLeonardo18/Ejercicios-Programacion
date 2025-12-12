@@ -1,0 +1,29 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animal Favorito</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <h1>Ingresa Tu Animal Favorito</h1>
+    <form action="/favorite" method="post">
+        <label for="animal">Animal:</label>
+        <input 
+        id="animal" 
+        name="animal" 
+        type="text" 
+        required 
+        pattern="[A-Za-zñÑáéíóúÁÉÍÓÚ\s]+">
+        <button type="submit">Enviar</button>
+    </form>
+
+
+    <!-- Importamos el código JS que esta en el public -->
+    <script type="module">
+        import { initValidation } from '/js/handleError.js';
+        initValidation();
+    </script>
+    
+</body>
+</html>

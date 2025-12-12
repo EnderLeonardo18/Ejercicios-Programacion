@@ -1,0 +1,22 @@
+// 🎦 Países donde se produce cine y anime notable
+export enum PaisCine {
+  EstadosUnidos = "Estados Unidos",
+  ReinoUnido = "Reino Unido",
+  Francia = "Francia",
+  Alemania = "Alemania",
+  Italia = "Italia",
+  España = "España",
+  Canada = "Canadá",
+  Mexico = "México",
+  Argentina = "Argentina",
+  Brasil = "Brasil",
+  Chile = "Chile",
+  Colombia = "Colombia",
+  Venezuela = "Venezuela",
+  Japon = "Japón",
+  CoreaDelSur = "Corea del Sur",
+  China = "China",
+  India = "India",
+  Australia = "Australia",
+  NuevaZelanda = "Nueva Zelanda",
+}
